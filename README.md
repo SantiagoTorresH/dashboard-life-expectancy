@@ -1,6 +1,6 @@
 # Dashboard Interactivo: Esperanza de Vida y Factores Asociados (OMS)
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]([TU_URL_DE_STREAMLIT])
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dashboard-life-expectancy.streamlit.app/)
 
 ## Descripción del Proyecto
 Este proyecto transforma el Análisis Exploratorio de Datos (EDA) desarrollado en la Tarea 3 sobre el conjunto de datos *Life Expectancy (WHO)* en un dashboard interactivo construido con **Streamlit**. Su propósito es comunicar de forma visual, dinámica y accesible los patrones observados en los datos históricos de esperanza de vida, escolaridad, mortalidad y desarrollo a audiencias no técnicas y tomadores de decisiones.
@@ -8,10 +8,11 @@ Este proyecto transforma el Análisis Exploratorio de Datos (EDA) desarrollado e
 A diferencia de un informe técnico centrado exclusivamente en cálculos estadísticos, esta aplicación permite explorar subconjuntos de información mediante filtros interactivos, observar indicadores clave en tiempo real y comprender los hallazgos principales junto con sus implicaciones prácticas y limitaciones observacionales, sin caer en interpretaciones causales apresuradas.
 
 ## Enlace al Dashboard Publicado
-* **Streamlit Community Cloud:** [Mi dashboard está publicado en: TU_URL_DE_STREAMLIT]
+* **Streamlit Community Cloud:** [Mi dashboard está publicado en: [https://dashboard-life-expectancy.streamlit.app/](https://dashboard-life-expectancy.streamlit.app/)]
 
 ## Captura de Pantalla del Dashboard
-![Captura del dashboard en funcionamiento](c:\Users\Usuario\Documents\UNAD 2026 II PERIODO 16-04 (2204)\PROGRAMACIÓN PARA EL ANÁLISIS DE DATOS\Tarea 4 - Comunicación de resultados mediante dashboard interactivo\Screenshot_1.png)
+![Captura del dashboard en funcionamiento](dashboard1.png)
+![Captura 2](captura_dashboard2.png)
 
 ## Hallazgos Principales del EDA
 * **Brecha entre grupos de desarrollo:** Se observa una diferencia marcada y persistente en la esperanza de vida promedio entre los países clasificados como desarrollados y aquellos en desarrollo a lo largo del periodo analizado.
@@ -24,8 +25,8 @@ Sigue estos pasos para ejecutar la aplicación en tu equipo:
 
 1. Clona o descarga este repositorio en tu computadora:
    ```bash
-   git clone [TU_URL_DE_GITHUB]
-   cd [NOMBRE_DE_TU_REPOSITORIO]
+   git clone https://github.com/SantiagoTorresH/dashboard-life-expectancy.git 
+   cd dashboard-life-expectancy
 
    - instala las dependencias necesarias con: 
    pip install -r requirements.txt
