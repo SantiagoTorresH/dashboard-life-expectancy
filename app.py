@@ -87,7 +87,7 @@ if df_filtrado.empty:
     st.stop()
 
 # --- SECCIÓN 1: EXPLORACIÓN DE DATOS ---
-st.header("1. Exploración de datos")
+st.header("1. Exploración de datos🔍🔎")
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("Registros filtrados", f"{len(df_filtrado):,}")
 c2.metric("Países representados", f"{df_filtrado['Country'].nunique()}")
@@ -103,7 +103,7 @@ c4.metric(
 st.dataframe(df_filtrado, use_container_width=True, height=280)
 
 # --- SECCIÓN 2: VISUALIZACIONES INTERACTIVAS ---
-st.header("2. Visualizaciones interactivas")
+st.header("2. Visualizaciones interactivas👁️")
 sns.set_theme(style="whitegrid")
 
 col_g1, col_g2 = st.columns(2)
@@ -243,3 +243,6 @@ with col_n2:
     ax_n2.set_ylabel("Esperanza de vida (años)")
     plt.tight_layout()
     st.pyplot(fig_n2)
+ 
+print("Created by Santiago :) ")    
+## Developed with the help of gemini. 

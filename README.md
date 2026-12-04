@@ -2,9 +2,7 @@
 
 
 
-<a href="https://dashboard-life-expectancy.streamlit.app/" target="_blank">
-  <img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Streamlit App">
-</a>
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dashboard-life-expectancy.streamlit.app/)
 
 ## Descripción del Proyecto
 Este proyecto transforma el Análisis Exploratorio de Datos (EDA) desarrollado en la Tarea 3 sobre el conjunto de datos *Life Expectancy (WHO)* en un dashboard interactivo construido con **Streamlit**. Su propósito es comunicar de forma visual, dinámica y accesible los patrones observados en los datos históricos de esperanza de vida, escolaridad, mortalidad y desarrollo a audiencias no técnicas y tomadores de decisiones.
@@ -12,10 +10,7 @@ Este proyecto transforma el Análisis Exploratorio de Datos (EDA) desarrollado e
 A diferencia de un informe técnico centrado exclusivamente en cálculos estadísticos, esta aplicación permite explorar subconjuntos de información mediante filtros interactivos, observar indicadores clave en tiempo real y comprender los hallazgos principales junto con sus implicaciones prácticas y limitaciones observacionales, sin caer en interpretaciones causales apresuradas.
 
 ## Enlace al Dashboard Publicado
-* **Streamlit Community Cloud:** 
-  <a href="https://dashboard-life-expectancy.streamlit.app/" target="_blank">
-    https://dashboard-life-expectancy.streamlit.app/
-  </a>
+* **Streamlit Community Cloud:** [Mi dashboard está publicado en: https://dashboard-life-expectancy.streamlit.app/]
 
 ## Captura de Pantalla del Dashboard
 ![Captura del dashboard en funcionamiento](dashboard1.png)
