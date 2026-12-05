@@ -10,6 +10,7 @@ Este proyecto transforma el Análisis Exploratorio de Datos (EDA) desarrollado e
 A diferencia de un informe técnico centrado exclusivamente en cálculos estadísticos, esta aplicación permite explorar subconjuntos de información mediante filtros interactivos, observar indicadores clave en tiempo real y comprender los hallazgos principales junto con sus implicaciones prácticas y limitaciones observacionales, sin caer en interpretaciones causales apresuradas.
 
 ## Enlace al Dashboard Publicado
+-- ctrl + click para abrir en nueva ventana --
 * **Streamlit Community Cloud:** [Mi dashboard está publicado en: https://dashboard-life-expectancy.streamlit.app/]
 
 ## Captura de Pantalla del Dashboard

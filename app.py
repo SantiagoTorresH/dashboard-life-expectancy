@@ -69,6 +69,11 @@ with st.sidebar:
     )
 
     buscar_pais = st.text_input("Buscar país (opcional)", placeholder="Ej. Colombia, Spain...")
+    
+    
+    st.divider()
+    st.markdown("**Autor:** Santiago Torres Herrera")
+    st.caption("Curso: Programación para el análisis de datos (UNAD) · Grupo 15")
 
 # Aplicar filtros de forma segura
 df_filtrado = df[
@@ -174,7 +179,7 @@ with col_g4:
     st.pyplot(fig4)
 
 # --- SECCIÓN 3: VALIDACIÓN ESTADÍSTICA ---
-st.header("3. Validación estadística")
+st.header("3. Validación estadística💹📊")
 g_dev = df[df["Status"] == "Developed"]["Life expectancy"].dropna()
 g_dep = df[df["Status"] == "Developing"]["Life expectancy"].dropna()
 t_stat, p_val = stats.ttest_ind(g_dev, g_dep, equal_var=False)
@@ -190,7 +195,7 @@ st.info(
 )
 
 # --- SECCIÓN 4: NARRATIVA PARA AUDIENCIA NO TÉCNICA ---
-st.header("4. Hallazgos y recomendaciones - Narrativa analítica para audiencia no técnica")
+st.header("4. Hallazgos y recomendaciones - Narrativa analítica para audiencia no técnica 🔎")
 
 st.markdown(
     """
@@ -244,5 +249,5 @@ with col_n2:
     plt.tight_layout()
     st.pyplot(fig_n2)
  
-print("Created by Santiago :) ")    
+# print("Created by Santiago :) ")    
 ## Developed with the help of gemini. 
